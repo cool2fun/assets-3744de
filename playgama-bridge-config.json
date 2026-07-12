@@ -1,0 +1,270 @@
+{
+    "platforms": {
+        "yandex": {
+            "gameId": "389971"
+        }
+    },
+    "advertisement": {
+        "interstitial": {
+            "preloadOnStart": true
+        },
+        "rewarded": {
+            "preloadOnStart": true
+        }
+    },
+    "payments": [
+        {
+            "id": "shop_item_0",
+			"yandex": {
+                "id": "shop_item_0"
+            },
+			"playgama": {
+                "amount": 49
+            }
+        },	
+        {
+            "id": "shop_item_1",
+			"yandex": {
+                "id": "shop_item_1"
+            },
+			"playgama": {
+                "amount": 119
+            }		
+        },	
+        {
+            "id": "shop_item_2",
+			"yandex": {
+                "id": "shop_item_2"
+            },
+			"playgama": {
+                "amount": 299
+            }			
+        },	
+        {
+            "id": "shop_item_3",
+			"yandex": {
+                "id": "shop_item_3"
+            },
+			"playgama": {
+                "amount": 100
+            }
+        },	
+        {
+            "id": "shop_item_4",
+			"yandex": {
+                "id": "shop_item_4"
+            },
+			"playgama": {
+                "amount": 400
+            }
+        },	
+        {
+            "id": "shop_item_5",
+			"yandex": {
+                "id": "shop_item_5"
+            },
+			"playgama": {
+                "amount": 600
+            }
+        },	
+        {
+            "id": "shop_item_12",
+			"yandex": {
+                "id": "shop_item_12"
+            },
+			"playgama": {
+                "amount": 125
+            }
+        },	
+        {
+            "id": "shop_item_13",
+			"yandex": {
+                "id": "shop_item_13"
+            },
+			"playgama": {
+                "amount": 200
+            }
+        },
+        {
+            "id": "shop_item_14",
+			"yandex": {
+                "id": "shop_item_14"
+            },
+			"playgama": {
+                "amount": 350
+            }
+        },	
+        {
+            "id": "shop_item_29",
+			"yandex": {
+                "id": "shop_item_29"
+            },
+			"playgama": {
+                "amount": 269
+            }
+        },	
+        {
+            "id": "shop_item_30",
+			"yandex": {
+                "id": "shop_item_30"
+            },
+			"playgama": {
+                "amount": 199
+            }
+        },		
+        {
+            "id": "character_1",
+			"yandex": {
+                "id": "character_1"
+            },
+			"playgama": {
+                "amount": 129
+            }
+        },
+		{
+            "id": "character_2",
+			"yandex": {
+                "id": "character_2"
+            },
+			"playgama": {
+                "amount": 59
+            }
+        },
+		{			
+            "id": "character_3",
+			"yandex": {
+                "id": "character_3"
+            },
+			"playgama": {
+                "amount": 59
+            }
+        },	
+		{		
+            "id": "character_4",
+			"yandex": {
+                "id": "character_4"
+            },
+			"playgama": {
+                "amount": 59
+            }
+        },	
+		{
+            "id": "character_5",
+			"yandex": {
+                "id": "character_5"
+            },
+			"playgama": {
+                "amount": 89
+            }
+        },
+		{		
+            "id": "character_6",
+			"yandex": {
+                "id": "character_6"
+            },
+			"playgama": {
+                "amount": 59
+            }
+        },
+		{		
+            "id": "character_7",
+			"yandex": {
+                "id": "character_7"
+            },
+			"playgama": {
+                "amount": 119
+            }
+        },	
+		{		
+            "id": "character_8",
+			"yandex": {
+                "id": "character_8"
+            },
+			"playgama": {
+                "amount": 149
+            }
+        },		
+		{		
+            "id": "character_9",
+			"yandex": {
+                "id": "character_9"
+            },
+			"playgama": {
+                "amount": 129
+            }
+        },
+		{		
+            "id": "character_10",
+			"yandex": {
+                "id": "character_10"
+            },
+			"playgama": {
+                "amount": 99
+            }
+        },		
+		{		
+            "id": "character_11",
+			"yandex": {
+                "id": "character_11"
+            },
+			"playgama": {
+                "amount": 119
+            }
+        },	
+		{		
+            "id": "character_12",
+			"yandex": {
+                "id": "character_12"
+            },
+			"playgama": {
+                "amount": 79
+            }
+        },	
+		{		
+            "id": "character_13",
+			"yandex": {
+                "id": "character_13"
+            },
+			"playgama": {
+                "amount": 89
+            }
+        },	
+		{		
+            "id": "character_14",
+			"yandex": {
+                "id": "character_14"
+            },
+			"playgama": {
+                "amount": 89
+            }
+        },	
+		{		
+            "id": "character_15",
+			"yandex": {
+                "id": "character_15"
+            },
+			"playgama": {
+                "amount": 69
+            }
+        },	
+		{		
+            "id": "character_16",
+			"yandex": {
+                "id": "character_16"
+            },
+			"playgama": {
+                "amount": 99
+            }
+        },	
+		{		
+            "id": "character_17",
+			"yandex": {
+                "id": "character_17"
+            },
+			"playgama": {
+                "amount": 129
+            }
+        }			
+    ],
+    "leaderboards": []
+}
